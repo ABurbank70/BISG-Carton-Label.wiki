@@ -1,10 +1,10 @@
-Name
+    Name
       cartonlabel (standalone)
 
-Synopsys
+    Synopsys
       Generate a BISAC (or BISG) carton label
 
-  Required Modules
+    Required Modules
     *   perl-tk Tk -- available from CPAN, but it's much easier to install
         using a package manager like "sudo apt-get install perl-tk". If
         using Activestate Perl (on Windows) note that Tkx is installed, but
@@ -22,7 +22,7 @@ Synopsys
         however, so 'chr(0x07)' is used instead. The author of
         PDF::Reuse::Barcode seemed shocked that anyone would need that...
 
-  Notes
+    Notes
     The ISBN is converted into a GTIN by adding a 1, chopping off the last
     digit, and making a new checksum. The price should be entered in as a
     batch (that may be specific to our partner), so $8.95 should be entered
@@ -31,11 +31,11 @@ Synopsys
     see some (kind-of) useful information about what's going on behind the
     scenes.
 
-   TODO
+    TODO
     Validate input on entry to catch errors. Add adjustments for generic
     usage.
 
-  Author
+    Author
       Anthony Burbank, 2016
 
 
