@@ -8,3 +8,16 @@ It will convert everything to UPPERCASE, so don't worry about capitalization.  B
 
 The labels are two per page, 4" x 6", as close to BISG compliant as I could get.  The Barcodes are in 128C format (except for the PRICE barcode) and include a 'FNC1' code.  *Not using the 'FNC1' is what causes most of the problems along the supply chain.*  Each PDF document is named by the first 6 letters of the title and then the ROW number from the spreadsheet (to avoid overwriting?).  You can add `-debug` to the command line and get more verbose messages about the conversion process.
 
+Requires:
+
+[Tk](http://search.cpan.org/~srezic/Tk-804.033/Tk.pod)
+
+[PDF::Reuse](http://search.cpan.org/~cnighs/PDF-Reuse-0.39/lib/PDF/Reuse.pm)
+
+[PDF::Reuse::Barcode](http://search.cpan.org/~cnighs/PDF-Reuse-Barcode-0.07/Barcode.pm)
+
+[Barcode::Code128](http://search.cpan.org/~wrw/Barcode-Code128-2.21/lib/Barcode/Code128.pm)
+
+[Spreadsheet::ParseExcel](http://search.cpan.org/~dougw/Spreadsheet-ParseExcel-0.65/lib/Spreadsheet/ParseExcel.pm)
+
+[Switch](http://search.cpan.org/~chorny/Switch-2.17/Switch.pm)
