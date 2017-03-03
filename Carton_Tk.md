@@ -1,3 +1,4 @@
+![Screenshot](https://github.com/ABurbank70/BISG-Carton-Label/blob/master/tk_gui_small.png)
 This GUI version is for single conversions.  It takes input from the user and processes it into a PDF document -- two labels on each page.
 
 It will convert everything to UPPERCASE, so don't worry about capitalization.  BATCH should be in the format `795R` (US only) or `795/895R` (US/CAN), because that's what the distributor we work with requires.
