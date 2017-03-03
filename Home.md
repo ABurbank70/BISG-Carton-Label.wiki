@@ -38,4 +38,4 @@
     Author
       Anthony Burbank, 2016
 
-https://github.com/ABurbank70/BISG-Carton-Label/blob/master/demoPDF2_small.png
+![Screenshot](https://github.com/ABurbank70/BISG-Carton-Label/blob/master/demoPDF2_small.png)
