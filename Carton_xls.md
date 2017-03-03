@@ -12,8 +12,6 @@ You need to edit the code and change `my $publisher=` to your company name (look
 
 Requires:
 
-[Tk](http://search.cpan.org/~srezic/Tk-804.033/Tk.pod)
-
 [PDF::Reuse](http://search.cpan.org/~cnighs/PDF-Reuse-0.39/lib/PDF/Reuse.pm)
 
 [PDF::Reuse::Barcode](http://search.cpan.org/~cnighs/PDF-Reuse-Barcode-0.07/Barcode.pm)
