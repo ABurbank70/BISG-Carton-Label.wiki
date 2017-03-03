@@ -2,7 +2,7 @@
       cartonlabel (standalone)
 
     Synopsys
-      Generate a BISAC (or BISG) carton label
+      Generate a BISG carton label
 
     Required Modules
     *   perl-tk Tk -- available from CPAN, but it's much easier to install
