@@ -2,3 +2,7 @@
 ![Screenshot](https://github.com/ABurbank70/BISG-Carton-Label/blob/master/demoPDF2_small.png)
 
 See the wiki pages for the GUI version (Carton_tk) or the Spreadsheet version (Carton_xls) for specific requirements.
+
+These programs can make a very specific type of shipping label (primarily for the publishing industry, but I suppose others might use it too) based on the Book Industry Study Group specifications.  See the actual standards guide at http://bisg.org/page/Guides under "Guidelines for Shipping Container Labeling"
+
+It features a GTIN-14 compliant barcode and generates a PDF with two labels on each page.
