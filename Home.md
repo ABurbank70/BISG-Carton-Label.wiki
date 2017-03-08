@@ -5,4 +5,4 @@ See the wiki pages for the GUI version (Carton_tk) or the Spreadsheet version (C
 
 These programs can make a very specific type of shipping label (primarily for the publishing industry, but I suppose others might use it too) based on the Book Industry Study Group specifications.  See the actual standards guide at http://bisg.org/page/Guides under "Guidelines for Shipping Container Labeling"
 
-It features a GTIN-14 compliant barcode and generates a PDF with two labels on each page.
+They feature a GTIN-14 compliant barcode and generates a PDF with two labels on each page.
