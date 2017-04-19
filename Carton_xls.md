@@ -10,7 +10,7 @@ The labels are two per page, 4" x 6", as close to BISG compliant as I could get.
 
 You need to edit the code and change `my $publisher=` to your company name (look for the `TODO` blocks at line 28)
 
-Requires:
+##Requires:
 
 [PDF::Reuse](http://search.cpan.org/~cnighs/PDF-Reuse-0.39/lib/PDF/Reuse.pm)
 
@@ -21,3 +21,7 @@ Requires:
 [Spreadsheet::ParseExcel](http://search.cpan.org/~dougw/Spreadsheet-ParseExcel-0.65/lib/Spreadsheet/ParseExcel.pm)
 
 [Switch](http://search.cpan.org/~chorny/Switch-2.17/Switch.pm)
+
+##BUGS
+
+The XLS document may contain UNICODE that will break things, even if you didn't type it in (see https://github.com/ABurbank70/BISG-Carton-Label/issues/8 ).  I've fixed the single quote issue, but haven't fixed EM (--) and QUOTE (") which are probably going to pop up soon....
