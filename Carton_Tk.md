@@ -6,6 +6,8 @@ The labels are two per page, 4" x 6", as close to BISG compliant as I could get.
 
 You need to edit the code and change `my $publisher=` to your company name (look for the `TODO` blocks at line 28)
 
+The 'OUTPUT TO PNG' option only works if `convert` is installed on your system
+
 Requires:
 
 [Tk](http://search.cpan.org/~srezic/Tk-804.033/Tk.pod)
@@ -15,5 +17,7 @@ Requires:
 [PDF::Reuse::Barcode](http://search.cpan.org/~cnighs/PDF-Reuse-Barcode-0.07/Barcode.pm)
 
 [Barcode::Code128](http://search.cpan.org/~wrw/Barcode-Code128-2.21/lib/Barcode/Code128.pm)
+
+[convert](https://www.imagemagick.org/script/index.php) 
 
 ![Screenshot](https://github.com/ABurbank70/BISG-Carton-Label/blob/master/tk_gui_small.png)
