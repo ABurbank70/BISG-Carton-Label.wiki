@@ -6,7 +6,7 @@ The labels are two per page, 4" x 6", as close to BISG compliant as I could get.
 
 You need to edit the code and change `my $publisher=` to your company name (look for the `TODO` blocks at line 28)
 
-The 'OUTPUT TO PNG' option only works if `convert` is installed on your system
+The 'Also create a PNG of the PDF' option only works if `convert` is installed on your system
 
 Requires:
 
