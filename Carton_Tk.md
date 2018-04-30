@@ -4,7 +4,7 @@ It will convert everything to UPPERCASE, so don't worry about capitalization.  B
 
 The labels are two per page, 4" x 6", as close to BISG compliant as I could get.  The Barcodes are in 128C format (except for the PRICE barcode) and include a 'FNC1' code.  *Not using the 'FNC1' is what causes most of the problems along the supply chain.*  You can add `-debug` as a command line argument to get more verbose output.
 
-You need to edit the code and change `my $publisher=` to your company name (look for the `TODO` blocks at line 28)
+You need to edit the code and change `my $publisher=` to your company name (look for the `TODO` blocks at line 28).  You also need to update the array `@pub_list` with your company/imprint names to be able to choose the right one for the label.  
 
 The 'Also create a PNG image of PDF' option only works if `convert` is installed on your system
 
