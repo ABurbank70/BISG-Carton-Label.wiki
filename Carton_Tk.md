@@ -6,6 +6,8 @@ The labels are two per page, 4" x 6", as close to BISG compliant as I could get.
 
 You need to edit the code and change `my $publisher=` to your company name (look for the `TODO` blocks at line 28).  You also need to update the array `@pub_list` with your company/imprint names to be able to choose the right one for the label.  
 
+There are several ways to format an ISBN, either 978-0-00000-000-0 or 978-0-000000-00-0.  There's an option now to choose which format shows on the label.  It's not really important, just for consistency.
+
 The 'Also create a PNG image of PDF' option only works if `convert` is installed on your system
 
 Requires:
