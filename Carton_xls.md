@@ -22,6 +22,10 @@ You need to edit the code and change `my $publisher=` to your company name (look
 
 [Switch](http://search.cpan.org/~chorny/Switch-2.17/Switch.pm)
 
+## NOTES
+
+Updated_Carton_xls can now include a VENDOR CODE after the PPON.  It's not valid in any way, beware using it outside of one specific partner that requires it.
+
 ## BUGS
 
 The XLS document may contain UNICODE that will break things, even if you didn't type it in (see https://github.com/ABurbank70/BISG-Carton-Label/issues/8 ).  I've fixed the single quote issue, but haven't fixed EM (--) and QUOTE (") which are probably going to pop up soon....
