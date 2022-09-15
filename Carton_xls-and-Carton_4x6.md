@@ -24,7 +24,7 @@ You need to edit the code and change `my $publisher=` to your company name (look
 
 ## NOTES
 
-Updated_Carton_xls can now include a VENDOR CODE after the PPON.  It's not valid in any way, beware using it outside of one specific partner that requires it.  You need to update your xls template with the new field:
+Updated_Carton_xls can now include a VENDOR CODE after the PPON.  It's not valid in any way, beware using it outside of one specific partner that requires it.  You can leave it blank if you don't need it.  But you do need to update your xls template with the new field:
 
     | Title | Author | CoO (Country of Origin) | ISBN | Batch | PPON (Purchase Order) | Vendor Code | QTY | WGT |
 
