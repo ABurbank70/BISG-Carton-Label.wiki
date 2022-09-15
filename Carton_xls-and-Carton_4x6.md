@@ -2,7 +2,7 @@ This version is for batch conversion.  It takes a spreadsheet (.xls format) and 
 
 You should use `Carton_xls_template.xls` or create your own spreadsheet with the format:
 
-    | Title | Author | CoO (Country of Origin) | ISBN | Batch | PPON (Purchase Order) | QTY | WGT |
+    | Title | Author | CoO (Country of Origin) | ISBN | Batch | PPON (Purchase Order) | Vendor Code | QTY | WGT |
 
 It will convert everything to UPPERCASE, so don't worry about capitalization.  BATCH should be in the format `795R` (US only) or `795/895R` (US/CAN), because that's what the distributor we work with requires.
 
